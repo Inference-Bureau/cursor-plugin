@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Inference Bureau for Cursor</title>
+<meta name="description" content="Fix Auditor's review findings and work with your Inference Bureau apps' data, from Cursor.">
+<link rel="icon" href="../assets/logo.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a0a0a;color:#ededed;font:16px/1.55 system-ui,sans-serif}a{color:inherit}
+.w{max-width:1040px;margin:0 auto;padding:28px 24px 56px}
+header{display:flex;justify-content:space-between;align-items:center;font-weight:600}header div{display:flex;gap:10px;align-items:center}
+.hero{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center;margin:56px 0}
+h1{font-size:42px;line-height:1.1;margin:0 0 16px;letter-spacing:-.02em}
+.btn{display:inline-block;background:#ededed;color:#0a0a0a;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:600;margin-top:12px}
+.chat{background:#161616;border:1px solid #2c2c2c;border-radius:10px;overflow:hidden}
+.tabs{display:flex;border-bottom:1px solid #2c2c2c;font-size:14px}.tabs span{padding:10px 16px;color:#888}.tabs .on{color:#ededed;border-bottom:2px solid #ededed}
+.chat input{position:absolute;opacity:0;pointer-events:none}
+.tabs label{padding:10px 16px;color:#888;cursor:pointer}
+.panel{display:none}
+#t1:checked~.tabs label[for=t1],#t2:checked~.tabs label[for=t2]{color:#ededed;border-bottom:2px solid #ededed}
+#t1:checked~.p1,#t2:checked~.p2{display:block}
+#t1:focus-visible~.tabs label[for=t1],#t2:focus-visible~.tabs label[for=t2]{outline:2px solid #ededed;outline-offset:-4px}
+.msg{padding:16px}.me{background:#222;border-radius:8px;padding:10px 12px;margin-bottom:12px}
+.ai{font-size:14px;color:#cfcfcf}.ai li{margin:4px 0}.tag{font:12px ui-monospace,monospace;background:#2c2c2c;padding:1px 6px;border-radius:4px;margin-right:6px}
+.cap{padding:0 16px 14px;font-size:13px;color:#888}
+h2{font-size:22px;margin:56px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.g{border:1px solid #2c2c2c;border-radius:8px;padding:14px}.g b{display:block}.g small{color:#999}
+.strip{margin-top:40px;border:1px solid #ededed;border-radius:8px;padding:16px 20px;font-weight:600}
+.steps{display:flex;gap:24px;color:#cfcfcf}
+footer{margin-top:48px;font-size:14px;color:#999;display:flex;gap:20px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.steps{flex-direction:column;gap:6px}}
+</style>
+<div class="w">
+<header><div><svg width="28" height="28" viewBox="0 0 24 24"><path transform="rotate(-24 12 12)" fill="currentColor" d="M5.203 8.6A7.6 7.6 0 0 1 18.797 8.6ZM5.203 15.4A7.6 7.6 0 0 0 18.797 15.4ZM0 10.4H24V13.6H0Z"/></svg> Inference Bureau</div><a href="#">Docs</a></header>
+<section class="hero"><div><h1>Your review findings and app data, one question away.</h1><p>Ask Cursor to fix what Auditor flagged on your pull request, or to look up and change records in your apps.</p><a class="btn" href="#">Install in Cursor</a></div>
+<div class="chat"><input type="radio" name="t" id="t1" checked aria-label="Review findings"><input type="radio" name="t" id="t2" aria-label="App data">
+<div class="tabs"><label for="t1">Review findings</label><label for="t2">App data</label></div>
+<div class="panel p1"><div class="msg"><div class="me">Fix Auditor's findings on this branch</div><div class="ai">Found 3 open findings on PR #214, worst first:<ul><li><span class="tag">high</span>Unchecked user id in order lookup</li><li><span class="tag">medium</span>Missing error handling on refund</li><li><span class="tag">low</span>Unused import</li></ul>Fixing the first one now.</div></div></div>
+<div class="panel p2"><div class="msg"><div class="me">Which items are still listed in my Consign app?</div><div class="ai">Counted records in development: <span class="tag">listed</span> items: 12. The three oldest:<ul><li>Walnut side table</li><li>Linen jacket</li><li>Brass desk lamp</li></ul>Want me to change any of them?</div></div></div>
+<div class="cap">Example conversations, illustrative.</div></div></section>
+<h2>What's inside</h2>
+<div class="grid"><div class="g"><b>Auditor</b><small>List, read and resolve review findings</small></div><div class="g"><b>Apps</b><small>List apps, create apps and environments</small></div><div class="g"><b>Records</b><small>Find, count, change, run actions, read events</small></div><div class="g"><b>Building</b><small>Files, models, roles, tests, deploy</small></div></div>
+<h2>Set up in three lines</h2>
+<div class="steps"><span>1. Install the plugin</span><span>2. Sign in once in your browser</span><span>3. Ask</span></div>
+<p style="color:#999;font-size:14px">Auditor needs its GitHub App on the repository. Apps need a team on Inference Bureau.</p>
+<div class="strip">Asks before it changes anything. Deploys only when you say so.</div>
+<footer><a href="#">Docs</a><a href="#">Privacy</a><a href="#">Contact</a><span>MIT license</span></footer>
+</div></html>
